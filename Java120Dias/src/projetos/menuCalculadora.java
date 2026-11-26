@@ -22,7 +22,7 @@ public class menuCalculadora {
 		System.out.println("2 - Subtrair");
 		System.out.println("3 - Multiplicar");
 		System.out.println("4 - Dividir");
-		System.out.println("Sair");
+		System.out.println("0 - Sair");
 		System.out.println("==============================");
 		System.out.println("Escolha uma opcao: ");
 		opcao = sc.nextInt();

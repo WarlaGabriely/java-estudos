@@ -38,11 +38,11 @@ public class CalculadoraImc {
 					if (imc < 18.5) {
 						System.out.println("Voce esta abaixo do peso.");
 						} else if (imc <= 24.9) {
-						System.out.println("Voce esta com o peso normal.");
+						System.out.println(", Voce esta com o peso normal.");
 					} else if (imc < 29.9) {
-						System.out.println(" Voce esta com sobrepeso.");
+						System.out.println(", Voce esta com sobrepeso.");
 					} else  {
-						System.out.println(" Voce esta com obesidade.");					
+						System.out.println(", Voce esta com obesidade.");					
 					} 	
 				} else {
 					 System.out.println("Peso ou altura inválidos!");
